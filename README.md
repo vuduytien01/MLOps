@@ -1,2 +1,2 @@
-# MLOps
-thông tin chi tiết train(kaggle) trong file link-chạy-trên-kaggle.txt
+# LLM
+NOTEBOOK CHI TIẾT Ở https://www.kaggle.com/code/vdt1501/leafnet-vision-v6
