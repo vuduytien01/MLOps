@@ -1,2 +1,2 @@
-# MLOps
-thông tin chi tiết train(kaggle) trong file link-chạy-trên-kaggle.txt
+# MAIN
+thông tin chi link notebook ở nhánh llm và vission
