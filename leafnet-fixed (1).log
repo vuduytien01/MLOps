@@ -1,0 +1,203 @@
+6.8s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+6.8s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+6.8s 3 0.00s - to python to disable frozen modules.
+6.8s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+7.3s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.3s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.3s 7 0.00s - to python to disable frozen modules.
+7.3s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.6s 9 [SETUP] Installing missing packages: ['onnxruntime>=1.18.0', 'onnxscript']
+29.4s 10 [AUTH] HF_TOKEN configured: True
+29.4s 11 DeviceStudent: cuda:0 | DeviceTeacher: cuda:1 | GPUs: 2 | Batch: 128 | AMP: True | Workers: 2 | PyTorch: 2.11.0+cu130 | timm: 1.0.30
+67.0s 12 [LAB] BrandonFors/Plant-Diseases-PlantVillage-Dataset: +16000 (total lab=16000)
+180.7s 13 [FIELD] MuzammilMax/Plant_Doc_Extended: +1298 (unmatched=184)
+180.7s 14 [FIELD] top unmatched labels: [('Corn___Common_rust', 116), ('Corn___Cercospora_leaf_spot Gray_leaf_spot', 68)]
+180.7s 15 NUM_CLASSES = 38 | sample labels = ['apple___apple_scab', 'apple___black_rot', 'apple___cedar_apple_rust', 'apple___healthy', 'blueberry___healthy']
+180.7s 16 Unique=17252 (dedup took 0.5s) | Process RAM=1.71 GB
+180.7s 17 Split -> train=13801 | val=1725 | test=1726
+293.7s 18 [Teacher convnext_tiny.fb_in22k_ft_in1k | ep 0] time=109.8s val_f1=95.05 val_top1=94.49
+361.3s 19 [Teacher convnext_tiny.fb_in22k_ft_in1k | ep 1] time=67.4s val_f1=96.38 val_top1=96.00
+428.6s 20 [Teacher convnext_tiny.fb_in22k_ft_in1k | ep 2] time=67.3s val_f1=97.18 val_top1=96.81
+496.2s 21 [Teacher convnext_tiny.fb_in22k_ft_in1k | ep 3] time=67.5s val_f1=97.30 val_top1=96.93
+563.1s 22 [Teacher convnext_tiny.fb_in22k_ft_in1k | ep 4] time=67.0s val_f1=97.41 val_top1=97.10
+632.2s 23 [Teacher convnext_tiny.fb_in22k_ft_in1k | ep 5] time=68.8s val_f1=97.60 val_top1=97.33
+716.8s 24 [Teacher swin_tiny_patch4_window7_224.ms_in22k_ft_in1k | ep 0] time=81.8s val_f1=95.96 val_top1=95.54
+798.5s 25 [Teacher swin_tiny_patch4_window7_224.ms_in22k_ft_in1k | ep 1] time=81.7s val_f1=96.07 val_top1=95.59
+880.2s 26 [Teacher swin_tiny_patch4_window7_224.ms_in22k_ft_in1k | ep 2] time=81.6s val_f1=96.34 val_top1=95.94
+961.8s 27 [Teacher swin_tiny_patch4_window7_224.ms_in22k_ft_in1k | ep 3] time=81.6s val_f1=97.39 val_top1=97.04
+1043.6s 28 [Teacher swin_tiny_patch4_window7_224.ms_in22k_ft_in1k | ep 4] time=81.6s val_f1=97.41 val_top1=97.04
+1125.3s 29 [Teacher swin_tiny_patch4_window7_224.ms_in22k_ft_in1k | ep 5] time=81.6s val_f1=97.69 val_top1=97.39
+1240.7s 30 [Teacher efficientnet_b3.ra2_in1k | ep 0] time=113.5s val_f1=93.29 val_top1=92.81
+1314.4s 31 [Teacher efficientnet_b3.ra2_in1k | ep 1] time=73.7s val_f1=94.58 val_top1=94.03
+1386.6s 32 [Teacher efficientnet_b3.ra2_in1k | ep 2] time=72.1s val_f1=95.58 val_top1=95.07
+1458.4s 33 [Teacher efficientnet_b3.ra2_in1k | ep 3] time=71.8s val_f1=95.95 val_top1=95.48
+1531.8s 34 [Teacher efficientnet_b3.ra2_in1k | ep 4] time=73.3s val_f1=96.10 val_top1=95.71
+1604.6s 35 [Teacher efficientnet_b3.ra2_in1k | ep 5] time=72.7s val_f1=96.28 val_top1=95.88
+1605.2s 36 Active teachers (best-first): [('swin_tiny_patch4_window7_224.ms_in22k_ft_in1k', 97.69), ('convnext_tiny.fb_in22k_ft_in1k', 97.6), ('efficientnet_b3.ra2_in1k', 96.28)]
+1605.2s 37 Ensemble weights: [0.4287, 0.4038, 0.1675]
+1712.3s 38 [Student | ep 00] {'epoch': 0, 'time_s': 105.5, 'train_loss': 1.0165, 'val_macro_f1': 95.1076, 'val_top1': 94.5507, 'lr': 0.0006}
+1795.8s 39 [Student | ep 01] {'epoch': 1, 'time_s': 83.4, 'train_loss': 0.4397, 'val_macro_f1': 96.121, 'val_top1': 95.6522, 'lr': 0.0012}
+1879.6s 40 [Student | ep 02] {'epoch': 2, 'time_s': 83.7, 'train_loss': 0.3358, 'val_macro_f1': 96.7209, 'val_top1': 96.3478, 'lr': 0.0012}
+1963.7s 41 [Student | ep 03] {'epoch': 3, 'time_s': 84.1, 'train_loss': 0.2968, 'val_macro_f1': 96.8806, 'val_top1': 96.5217, 'lr': 0.001194}
+2047.7s 42 [Student | ep 04] {'epoch': 4, 'time_s': 84.0, 'train_loss': 0.279, 'val_macro_f1': 96.1331, 'val_top1': 95.7101, 'lr': 0.001178}
+2131.7s 43 [Student | ep 05] {'epoch': 5, 'time_s': 84.1, 'train_loss': 0.2569, 'val_macro_f1': 96.5943, 'val_top1': 96.2319, 'lr': 0.001151}
+2215.9s 44 [Student | ep 06] {'epoch': 6, 'time_s': 84.1, 'train_loss': 0.2505, 'val_macro_f1': 96.885, 'val_top1': 96.4638, 'lr': 0.001113}
+2299.8s 45 [Student | ep 07] {'epoch': 7, 'time_s': 83.9, 'train_loss': 0.2378, 'val_macro_f1': 97.0066, 'val_top1': 96.5797, 'lr': 0.001067}
+2384.1s 46 [Student | ep 08] {'epoch': 8, 'time_s': 84.2, 'train_loss': 0.2321, 'val_macro_f1': 96.3816, 'val_top1': 96.0, 'lr': 0.001011}
+2468.1s 47 [Student | ep 09] {'epoch': 9, 'time_s': 84.0, 'train_loss': 0.2224, 'val_macro_f1': 96.9808, 'val_top1': 96.5797, 'lr': 0.000948}
+2552.4s 48 [Student | ep 10] {'epoch': 10, 'time_s': 84.1, 'train_loss': 0.2183, 'val_macro_f1': 97.0758, 'val_top1': 96.6957, 'lr': 0.000879}
+2636.4s 49 [Student | ep 11] {'epoch': 11, 'time_s': 84.2, 'train_loss': 0.2121, 'val_macro_f1': 97.1499, 'val_top1': 96.8116, 'lr': 0.000804}
+2720.6s 50 [Student | ep 12] {'epoch': 12, 'time_s': 84.1, 'train_loss': 0.2079, 'val_macro_f1': 97.249, 'val_top1': 96.8696, 'lr': 0.000726}
+2804.8s 51 [Student | ep 13] {'epoch': 13, 'time_s': 84.1, 'train_loss': 0.2004, 'val_macro_f1': 97.3033, 'val_top1': 96.9275, 'lr': 0.000646}
+2888.9s 52 [Student | ep 14] {'epoch': 14, 'time_s': 84.1, 'train_loss': 0.1968, 'val_macro_f1': 97.6574, 'val_top1': 97.3333, 'lr': 0.000564}
+2973.1s 53 [Student | ep 15] {'epoch': 15, 'time_s': 84.0, 'train_loss': 0.1935, 'val_macro_f1': 97.6168, 'val_top1': 97.2754, 'lr': 0.000484}
+3057.0s 54 [Student | ep 16] {'epoch': 16, 'time_s': 84.1, 'train_loss': 0.1913, 'val_macro_f1': 97.3909, 'val_top1': 97.0435, 'lr': 0.000406}
+3141.3s 55 [Student | ep 17] {'epoch': 17, 'time_s': 84.1, 'train_loss': 0.1902, 'val_macro_f1': 97.5382, 'val_top1': 97.2174, 'lr': 0.000331}
+3225.2s 56 [Student | ep 18] {'epoch': 18, 'time_s': 84.0, 'train_loss': 0.1893, 'val_macro_f1': 97.5988, 'val_top1': 97.2754, 'lr': 0.000262}
+3308.9s 57 [Student | ep 19] {'epoch': 19, 'time_s': 83.8, 'train_loss': 0.1877, 'val_macro_f1': 97.4925, 'val_top1': 97.1594, 'lr': 0.000199}
+3393.0s 58 [Student | ep 20] {'epoch': 20, 'time_s': 84.1, 'train_loss': 0.1858, 'val_macro_f1': 97.6481, 'val_top1': 97.3333, 'lr': 0.000143}
+3393.0s 59 Early stop at ep 20. best_val_f1=97.66
+3393.0s 60 saved /kaggle/working/leafnet_vision_outputs/student_final.pt
+3397.1s 61 Val Top1=97.33% | Val Macro-F1=97.66% | Fitted T=0.7565
+3402.2s 62 TEST 2x-Flip TTA -> Top1=97.39% | Macro-F1=97.74%
+3402.2s 63 TEST METRICS: {
+3402.2s 64 "top1": 97.3928157589803,
+3402.2s 65 "top5": 99.94206257242179,
+3402.2s 66 "macro_f1": 97.73502316974545,
+3402.2s 67 "weighted_f1": 97.39850262165793,
+3402.2s 68 "balanced_acc": 97.75854487111036,
+3402.2s 69 "mcc": 0.9732200220657268,
+3402.2s 70 "kappa": 0.9732012175556005,
+3402.2s 71 "worst_class_recall": 87.03703703703704,
+3402.2s 72 "nll": 0.13830086588859558
+3402.2s 73 }
+3402.2s 74 CAL: {
+3402.2s 75 "temperature": 0.7564829587936401,
+3402.2s 76 "raw_ece": 0.045458899994368904,
+3402.2s 77 "raw_mce": 0.7568217366933823,
+3402.2s 78 "raw_nll": 0.13830086588859558,
+3402.2s 79 "calibrated_ece": 0.005195331773780036,
+3402.2s 80 "calibrated_mce": 0.2774859368801117,
+3402.2s 81 "calibrated_nll": 0.10614993423223495
+3402.2s 82 }
+3407.3s 83 OOD: {
+3407.3s 84 "ood_source": "uoft-cs/cifar10",
+3407.3s 85 "msp": {
+3407.3s 86 "auroc": 0.9883526458091927,
+3407.3s 87 "aupr_out": 0.9571822928816827,
+3407.3s 88 "fpr@95tpr": 0.018333333333333333,
+3407.3s 89 "thr@95tpr": 0.9395198225975037
+3407.3s 90 },
+3407.3s 91 "energy": {
+3407.3s 92 "auroc": 0.9951168404789494,
+3407.3s 93 "aupr_out": 0.9880434060202944,
+3407.3s 94 "fpr@95tpr": 0.005,
+3407.3s 95 "thr@95tpr": 5.846823215484619
+3407.3s 96 },
+3407.3s 97 "cosine_centroid": {
+3407.3s 98 "auroc": 0.9985042487446891,
+3407.3s 99 "aupr_out": 0.9953349597473616,
+3407.3s 100 "fpr@95tpr": 0.0,
+3407.3s 101 "thr@95tpr": 0.8849024176597595
+3407.3s 102 }
+3407.3s 103 }
+3408.7s 104 Student complexity: {
+3408.7s 105 "params": 4250710,
+3408.7s 106 "params_m": 4.251,
+3408.7s 107 "macs": 215358400,
+3408.7s 108 "macs_m": 215.36,
+3408.7s 109 "flops_m": 430.72,
+3408.7s 110 "fp32_mb": 16.22,
+3408.7s 111 "fp16_mb": 8.11,
+3408.7s 112 "int8_est_mb": 4.05
+3408.7s 113 }
+3408.7s 114 Teacher complexity: {
+3408.7s 115 "swin_tiny_patch4_window7_224.ms_in22k_ft_in1k": {
+3408.7s 116 "params": 27548576,
+3408.7s 117 "params_m": 27.549,
+3408.7s 118 "macs": 4349686272,
+3408.7s 119 "macs_m": 4349.69,
+3408.7s 120 "flops_m": 8699.37,
+3408.7s 121 "fp32_mb": 105.09,
+3408.7s 122 "fp16_mb": 52.54,
+3408.7s 123 "int8_est_mb": 26.27
+3408.7s 124 },
+3408.7s 125 "convnext_tiny.fb_in22k_ft_in1k": {
+3408.7s 126 "params": 27849350,
+3408.7s 127 "params_m": 27.849,
+3408.7s 128 "macs": 4454792448,
+3408.7s 129 "macs_m": 4454.79,
+3408.7s 130 "flops_m": 8909.58,
+3408.7s 131 "fp32_mb": 106.24,
+3408.7s 132 "fp16_mb": 53.12,
+3408.7s 133 "int8_est_mb": 26.56
+3408.7s 134 },
+3408.7s 135 "efficientnet_b3.ra2_in1k": {
+3408.7s 136 "params": 10754638,
+3408.7s 137 "params_m": 10.755,
+3408.7s 138 "macs": 961230608,
+3408.7s 139 "macs_m": 961.23,
+3408.7s 140 "flops_m": 1922.46,
+3408.7s 141 "fp32_mb": 41.03,
+3408.7s 142 "fp16_mb": 20.51,
+3408.7s 143 "int8_est_mb": 10.26
+3408.7s 144 }
+3408.7s 145 }
+3410.3s 146 [ONNX] Exported FP32 OK -> /kaggle/working/leafnet_vision_outputs/leafnet_student_fp32.onnx (16.21 MB)
+3410.3s 147 [ONNX] FP32 max_abs_diff vs PyTorch = 9.536743e-07
+3418.2s 148 [ONNX] Quantized (static_qdq) -> /kaggle/working/leafnet_vision_outputs/leafnet_student_int8_qdq.onnx (4.54 MB)
+3442.3s 149 PARITY: {
+3442.3s 150 "fp32_max_abs_diff": 9.5367431640625e-07,
+3442.3s 151 "fp32_size_mb": 16.21,
+3442.3s 152 "int8_size_mb": 4.54,
+3442.3s 153 "quant_mode": "static_qdq",
+3442.3s 154 "onnx_fp32_test_no_tta": {
+3442.3s 155 "top1": 97.27694090382387,
+3442.3s 156 "top5": 99.88412514484357,
+3442.3s 157 "macro_f1": 97.62017227831483,
+3442.3s 158 "weighted_f1": 97.28568523974684,
+3442.3s 159 "balanced_acc": 97.65030256723749,
+3442.3s 160 "mcc": 0.972040777420105,
+3442.3s 161 "kappa": 0.972010257132171,
+3442.3s 162 "worst_class_recall": 84.0,
+3442.3s 163 "nll": 0.14137573540210724,
+3442.3s 164 "median_cpu_ms_per_img": 5.87
+3442.3s 165 },
+3442.3s 166 "onnx_int8_test_no_tta": {
+3442.3s 167 "top1": 93.97450753186558,
+3442.3s 168 "top5": 99.36268829663963,
+3442.3s 169 "macro_f1": 94.44029116089875,
+3442.3s 170 "weighted_f1": 94.03765754123361,
+3442.3s 171 "balanced_acc": 94.28147532291212,
+3442.3s 172 "mcc": 0.9382278505510505,
+3442.3s 173 "kappa": 0.9380614244450756,
+3442.3s 174 "worst_class_recall": 76.0,
+3442.3s 175 "nll": 0.28994813561439514,
+3442.3s 176 "median_cpu_ms_per_img": 6.75
+3442.3s 177 }
+3442.3s 178 }
+3442.3s 179 [CONTRACT] Saved labels.json, manifest.json, diagnostics.json
+3445.9s 180 [BUNDLE] Created /kaggle/working/leafnet_vision_artifacts.zip (34.32 MB)
+3445.9s 181 
+3445.9s 182 === OUTPUT ARTIFACTS ===
+3445.9s 183 - diagnostics.json (0.01 MB)
+3445.9s 184 - labels.json (0.00 MB)
+3445.9s 185 - leafnet_student_fp32.onnx (16.21 MB)
+3445.9s 186 - leafnet_student_int8_qdq.onnx (4.54 MB)
+3445.9s 187 - manifest.json (0.00 MB)
+3445.9s 188 - per_class_metrics.csv (0.00 MB)
+3445.9s 189 - plots/calibration_reliability.png (0.06 MB)
+3445.9s 190 - plots/confusion_matrix.png (0.04 MB)
+3445.9s 191 - plots/ood_roc.png (0.06 MB)
+3445.9s 192 - plots/student_curve.png (0.11 MB)
+3445.9s 193 - plots/worst10_recall.png (0.06 MB)
+3445.9s 194 - student_final.pt (16.40 MB)
+3445.9s 195 === DONE SUCCESSFULLY ===
+3455.6s 196 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+3455.6s 197 cells[i][c] = re.sub('\\\\\|', '|', cell)
+3455.7s 198 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+3455.7s 199 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+3456.4s 200 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+3461.2s 201 [NbConvertApp] Writing 35033316 bytes to __notebook__.ipynb
+3464.0s 202 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+3468.9s 203 [NbConvertApp] Writing 28428619 bytes to __results__.html
